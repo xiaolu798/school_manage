@@ -1,19 +1,18 @@
-# 忽略 Python 缓存
-__pycache__/
-*.py[cod]
-*$py.class
+# 核心：忽略依赖包
+node_modules/
 
-# 忽略虚拟环境
-venv/
-.venv/
-env/
+# 忽略打包后的静态资源
+dist/
 
-# 忽略上传的媒体文件和大资源（非常重要！）
-*.zip
-*.tar.gz
-*.exe
+# 忽略本地开发日志和缓存
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# 忽略本地配置文件
-.env
-.vscode/
+# 忽略编辑器配置
 .idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
